@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="template" client="site" method="upgrade" version="5.0">
+    <name>graceland_law</name>
+    <version>1.0.0</version>
+    <creationDate>2025-08-10</creationDate>
+    <author>Graceland Law</author>
+    <authorEmail>info@example.com</authorEmail>
+    <authorUrl>https://example.com</authorUrl>
+    <copyright>Copyright (c) 2025 Graceland Law</copyright>
+    <description>Graceland Law Firm Joomla template</description>
+
+    <files>
+        <filename>index.php</filename>
+        <filename>error.php</filename>
+        <filename>offline.php</filename>
+        <folder>css</folder>
+        <folder>js</folder>
+        <folder>images</folder>
+        <filename>templateDetails.xml</filename>
+    </files>
+
+    <positions>
+        <position>topbar</position>
+        <position>header</position>
+        <position>menu</position>
+        <position>banner</position>
+        <position>breadcrumbs</position>
+        <position>sidebar-left</position>
+        <position>main-top</position>
+        <position>main-bottom</position>
+        <position>bottom-a</position>
+        <position>footer</position>
+        <position>debug</position>
+    </positions>
+
+    <config>
+        <fields name="params">
+            <fieldset name="basic" label="Template options">
+                <field name="brand_name" type="text" label="Brand Name" default="Graceland Law" />
+                <field name="address" type="text" label="Address" default="Opposite Lady L Church Street Limbe" />
+                <field name="phone" type="text" label="Phone" default="" />
+                <field name="email" type="text" label="Email" default="" />
+                <field name="accent_color" type="color" label="Accent Color" default="#0b5ed7" />
+                <field name="show_topbar" type="radio" label="Show Top Bar" default="1">
+                    <option value="1">Yes</option>
+                    <option value="0">No</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>
